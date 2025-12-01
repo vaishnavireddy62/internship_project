@@ -1,0 +1,9 @@
+deep-translator
+pytesseract
+opencv-python
+speechrecognition
+sounddevice
+gtts
+langdetect
+playsound
+pillow
